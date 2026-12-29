@@ -13,5 +13,5 @@ window.LE_AYAR = {
   step: 10,              // jog adımı (mm): 0.1, 1, 10 veya 50
   simSpeed: 20,          // simülatör hızı
   iSmax: 600, iF: 2000,  // görsel: güç (S) ve hız (mm/dk)
-  sS: 800, sF: 1000      // SVG: güç (S) ve hız (mm/dk)
+  sS: 1000, sF: 1000      // SVG: güç (S) ve hız (mm/dk)
 };
