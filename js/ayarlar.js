@@ -6,8 +6,8 @@
 window.LE_AYAR = {
   transport: 'serial',   // 'serial' (USB) veya 'sim' (simülatör)
   baud: 115200,          // GRBL varsayılanı
-  areaW: 400,            // çalışma alanı X (mm) — bağlanınca $130'dan okunur
-  areaH: 400,            // çalışma alanı Y (mm) — bağlanınca $131'den okunur
+  areaW: 330,            // çalışma alanı X (mm) — bağlanınca $130'dan okunur
+  areaH: 330,            // çalışma alanı Y (mm) — bağlanınca $131'den okunur
   smax: 1000,            // maksimum lazer gücü S ($30)
   jogFeed: 2000,         // jog hızı (mm/dk)
   step: 10,              // jog adımı (mm): 0.1, 1, 10 veya 50
